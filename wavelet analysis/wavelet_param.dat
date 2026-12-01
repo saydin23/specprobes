@@ -1,0 +1,24 @@
+Delta = 13.8041 cm^-1 = 2.6002 rad/ps (std of frequency)
+fit range = [0.005, 8.000] ps
+wavelet time width sigma_t = 0.265 ps
+model (un4.py, unnormalized FFCF in cm^-2):
+  a0*cos(g0*t)*exp(-t/t0) + a1*exp(-t/t1) + a2*exp(-t/t2) + c
+a0 = 119.369698
+gamma = 1.2353
+tau0 = 0.3997 ps
+a1 = 0.000000
+tau1 = 0.0002 ps
+a2 = 48.593384
+tau2 = 1.9382 ps
+Offset (c) = 30.604583
+all parameters (value +/- std error):
+  a0  = 119.37 +/- 1.94
+  g0  = 1.2353 +/- 0.0678
+  t0  = 0.39968 +/- 0.00422
+  a1  = 2.1126e-10 +/- 2.85e-14
+  t1  = 0.0001522 +/- 1.9e-15
+  a2  = 48.593 +/- 1.52
+  t2  = 1.9382 +/- 0.0617
+  c   = 30.605 +/- 0.179
+C_fit(0) = 198.5677
+R-squared = 0.99545
